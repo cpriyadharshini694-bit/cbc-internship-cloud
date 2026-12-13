@@ -1,10 +1,10 @@
 # Day 1: Linux and the shell
 
-What I built: ...
+What I built: A shell script that checks a log file and a server list.
 
-What it printed: ...
+What it printed: 500 log lines, 29 failed requests, top 3 IPs, fullest disk web-11 (91%), highest CPU web-03 (91%)
 
-What I learned: ...
+What I learned: How to run Linux commands in Colab, and that -k5,5 sorts by only the 5th column.
 
 ![output](output_day1.png)
 
