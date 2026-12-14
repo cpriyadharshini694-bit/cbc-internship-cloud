@@ -1,10 +1,10 @@
 # Day 2: Git like a team
 
-What I built: ...
+What I built: A script that practises the Git team flow. 
 
-What it printed: ...
+What it printed: Branches feature/health and main, 3 commits on main, and the feature branch deleted after merge.
 
-What I learned: ...
+What I learned: A branch lets me try changes safely, and merging brings them into main.
 
 ![output](output_day2.png)
 
