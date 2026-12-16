@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: A Python script that reads a server access log and counts status codes and methods.
 
-What it printed: ...
+What it printed: 500 requests, 88.0% success rate, most 404s on /courses (7), 362 GET and 138 POST.
 
-What I learned: ...
+What I learned: 404 means the server could not find the page I asked for. 503 means the server cannot handle the request right now, because it is busy or under maintenance.
 
 ![output](output_day3.png)
 
